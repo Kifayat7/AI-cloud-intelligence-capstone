@@ -1,0 +1,6 @@
+# OPTIONAL: only install these if you deliberately enable Huawei Cloud integrations.
+huaweicloudsdkcore
+huaweicloudsdkocr
+huaweicloudsdknlp
+huaweicloudsdkimage
+esdk-obs-python

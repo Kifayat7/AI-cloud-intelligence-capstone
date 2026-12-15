@@ -1,0 +1,30 @@
+# Secrets (never commit)
+.env
+.streamlit/secrets.toml
+
+# Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# User data and generated output
+uploads/*
+results/*
+!uploads/.gitkeep
+!results/.gitkeep
+
+# NOTE: models/pretrained/ is NOT ignored (it holds the pretrained weights)
+# Trained models are re-created automatically (a few seconds)
+models/saved_models/*.joblib
+models/saved_models/*.json
+models/saved_models/*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Generated image dataset (recreated automatically)
+dataset/images/
