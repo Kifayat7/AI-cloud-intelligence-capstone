@@ -1,0 +1,32 @@
+# ---- CPU-only PyTorch wheels (much smaller than the default Linux build) ----
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# ---- App ----
+streamlit==1.40.2
+pandas>=2.0
+plotly==5.24.1
+python-dotenv==1.0.1
+Pillow>=10.0
+numpy>=1.24
+PyMuPDF>=1.24
+
+# ---- The three pretrained models ----
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.4.0        # YOLO26: yolo26n-cls.pt (classify) and yolo26n.pt (detect)
+easyocr>=1.7.1            # runs the CRAFT detector (craft_mlt_25k.pth) + english_g2.pth recognizer
+
+# ---- Export to ONNX (Edge AI page). onnx is capped so it stays compatible with Streamlit's protobuf ----
+onnx>=1.16,<1.18
+onnxslim
+protobuf>=3.20,<6
+
+# ---- Lightweight OCR alternative (about 0.45 GB RAM instead of 1.2 to 2 GB) ----
+rapidocr-onnxruntime>=1.3.24
+
+# ---- NLP and machine learning ----
+scikit-learn>=1.3
+joblib>=1.3
+langdetect==1.0.9
+vaderSentiment==3.3.2
+# Optional extra, not installed by default: transformers>=4.44,<5   (Hugging Face sentiment model)
